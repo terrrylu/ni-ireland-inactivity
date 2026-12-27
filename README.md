@@ -2,6 +2,23 @@
 
 Independent research project by Terry (Tianyi) Lu, Northeastern University (N.U.in at Queen's University Belfast), advised by Dr. Anh Pham.
 
+## Key findings
+
+![Bar chart showing the NI–Ireland inactivity gap was small before 2020 and widened after, for both men and women](charts/chart4_gap_summary.png)
+
+Before 2020, Northern Ireland's inactivity rate was within about 1 point of Ireland's, after adjusting for age groups. After 2020 the gap widened to about 4 points: 3.2 for women and 5.9 for men.
+
+### Inactivity over time
+![Line chart of inactivity rates in NI and Ireland, 2009–2025](charts/chart1_ni_vs_ireland.png)
+
+### By sex
+![Line charts of inactivity rates for women and men, NI vs Ireland, 2013–2023](charts/chart2_by_sex.png)
+
+### Employment, unemployment and inactivity
+![Three line charts comparing employment, unemployment and inactivity rates, NI vs Ireland, 2009–2025](charts/chart3_labour_market.png)
+
+Employment rates are now similar in both. The difference is in how people without work are classified: in NI they are more often outside the labour force than looking for work.
+
 **Question:** Why is economic inactivity higher in Northern Ireland than in the Republic of Ireland, and is it mainly about labour supply or labour demand?
 
 ## Contents
